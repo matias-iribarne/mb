@@ -128,6 +128,7 @@
     .contact-inner { display: flex; align-items: center; justify-content: space-between; gap: 30px; }
     .contact h2 { margin: 13px 0 0; font: 500 clamp(30px, 4vw, 44px)/1.12 var(--font-display); letter-spacing: -.055em; }
     .contact p { margin: 13px 0 0; color: var(--muted); font-size: 14px; }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
     footer { padding: 23px 0; color: #888b83; font-size: 13px; }
     .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
     .footer-social { color: var(--ink); }
@@ -285,10 +286,16 @@
           <h2>¿Qué necesita tu auto?</h2>
           <p>Escribinos por Whatsapp y charlamos.</p>
         </div>
-        <a class="button" href="https://wa.me/5493544545022?text=Me%20comunico%20desde%20el%20sitio%20web%20para%20realizar%20una%20consulta" target="_blank" rel="noopener noreferrer">
-          Contactar a Mecánica Bruno
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
-        </a>
+        <div class="contact-actions">
+          <a class="button" href="https://wa.me/5493544545022?text=Me%20comunico%20desde%20el%20sitio%20web%20para%20realizar%20una%20consulta" target="_blank" rel="noopener noreferrer">
+            Contactar a Mecánica Bruno
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+          <a class="button button-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Mec%C3%A1nica%20Bruno&amp;travelmode=driving" target="_blank" rel="noopener noreferrer">
+            Cómo llegar
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </a>
+        </div>
       </div>
     </section>
   </main>
